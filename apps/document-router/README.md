@@ -45,6 +45,6 @@ docker run --rm \
   `ghcr.io/marvey11/achterhus-utilities/document-router` with tags `:1.2.3`,
   `:1.2`, and `:1`. The `:latest` tag tracks builds from `main`.
 
-  ## Telemetry
+## Telemetry
 
 When `SERVICE_RUN_ID` is set by the service orchestrator, the router reports `jobs`, `moved`, `copied`, `ignored`, `quarantined`, and `dry_run`. Set `TELEMETRY_API_URL` to select the telemetry service endpoint; it defaults to `http://localhost:8000`. Without a run ID, telemetry is disabled.
