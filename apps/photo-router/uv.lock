@@ -529,7 +529,7 @@ wheels = [
 
 [[package]]
 name = "photo-router"
-version = "1.0.1"
+version = "1.0.2"
 source = { editable = "." }
 dependencies = [
     { name = "codescape-shared-pie" },
